@@ -1,16 +1,18 @@
-public class pattern6{
+public class pattern05{
     public void patternlogic(int n){
 
         for(int i=1;i<=n;i++){
             for(int j=1;j<=n-i+1;j++){
-                System.out.print(j);
+                System.out.print("*");
             }
             System.out.println("");
         }
     }
     public static void main(String[] args) {
-        pattern6 obj=new pattern6();
+        pattern05 obj=new pattern05();
         obj.patternlogic(5);
         
     }
 }
+
+

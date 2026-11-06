@@ -1,4 +1,4 @@
-public class pattern7 {
+public class pattern07 {
     public void patternlogic(int n) {
 
         for(int i = 0; i < n; i++) {
@@ -23,7 +23,7 @@ public class pattern7 {
     }
 
     public static void main(String[] args) {
-        pattern7 obj = new pattern7();
+        pattern07 obj = new pattern07();
         obj.patternlogic(5);
     }
 }
