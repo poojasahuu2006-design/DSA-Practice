@@ -6,7 +6,7 @@ public class countofdigits {
        count++;
       
      }
-     System.out.println("The count of a number is :" +count);
+     System.out.println("The count of all digits in a number is :" +count);
     }
     public static void main(String[] args) {
         countofdigits obj=new countofdigits();
