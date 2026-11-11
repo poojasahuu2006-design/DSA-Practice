@@ -13,6 +13,6 @@ public class largestdigit {
 }
     public static void main(String[] args) {
         largestdigit obj=new largestdigit();
-        obj.large(12345);
+        obj.large(345921);
     }
 }
