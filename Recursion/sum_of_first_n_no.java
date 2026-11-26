@@ -1,5 +1,4 @@
 import java.util.*;
-
 public class sum_of_first_n_no {
     public void fun(int i, int sum, int n) {
     // Base case
