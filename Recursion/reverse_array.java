@@ -1,9 +1,13 @@
 import java.util.Scanner;
 
 public class reverse_array{
-     public static void main(String[] args) {
+    public void array_elements(){
+             public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
         String  arr[]=["h","e","l","l","o"];
+        System.out.println("The  reverse array elements is:");
+        reverse_array obj=new reverse_array();
+        obj.array_elements();
 
      }
 }
