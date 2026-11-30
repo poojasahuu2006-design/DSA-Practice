@@ -6,7 +6,7 @@ public class reverse_array{
             return;
         }
         //print array elements
-        System.out.print(String(arr[i]+" "));
+        System.out.print(java.util.Arrays.toString(arr));
         //recurrsive call
         array_elements(i-1, arr);
     }
