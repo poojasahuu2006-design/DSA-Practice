@@ -1,6 +1,6 @@
 import java.util.Arrays;
 public class reverse_array {
- public void array_elements(int i, int j, char[] arr) {
+    public void array_elements(int i, int j, char[] arr) {
         // Base condition
         if (i >= j) {
             return;
@@ -12,7 +12,6 @@ public class reverse_array {
         // Recursive call
         array_elements(i + 1, j - 1, arr);
     }
-
     public static void main(String[] args) {
         char[] arr = {'h', 'e', 'l', 'l', 'o'};
         reverse_array obj = new reverse_array();
