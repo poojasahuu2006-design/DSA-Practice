@@ -15,6 +15,7 @@ public class prime {
         else{
          System.out.println("false");
         }
+        return;
       }
       
       primeno(i+1,num,count);
