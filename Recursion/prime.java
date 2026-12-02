@@ -8,14 +8,17 @@ public class prime {
          if(num%i==0){
          count=count+1;
       }
-      
-      primeno(i+1,num);
+      if(i>=num){
         if(count==0){
          System.out.println("true");
         }
         else{
          System.out.println("false");
         }
+      }
+      
+      primeno(i+1,num,count);
+        
     }
     public static void main(String[] args) {
         System.out.println("Enter the value of num:");
