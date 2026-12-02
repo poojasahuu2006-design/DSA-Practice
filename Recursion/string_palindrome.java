@@ -20,7 +20,7 @@ public class string_palindrome {
         System.out.print("The reversed string is :"+check);
       }
       else{
-         System.out.print("false");
+         System.out.println("false");
          System.out.print("The reversed string is :"+check);
       }
     }
