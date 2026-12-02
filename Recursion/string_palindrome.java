@@ -13,7 +13,7 @@ public class string_palindrome {
         Scanner sc=new Scanner(System.in);
         string_palindrome obj=new  string_palindrome();
         String str = sc.nextLine();
-        System.out.println("Give your String:" )
+        System.out.println("Give your String:" );
         String check =(obj.string_char(str.length() - 1, str));
     if(check.equals(str)){
         System.out.println("true");
