@@ -6,9 +6,7 @@ public class string_palindrome {
         return "";
      }
      return str.charAt(i)+string_char(i-1,str);
-     
-     
-    }
+     }
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
         string_palindrome obj=new  string_palindrome();
