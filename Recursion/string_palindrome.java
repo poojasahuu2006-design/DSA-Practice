@@ -21,6 +21,7 @@ public class string_palindrome {
       }
       else{
          System.out.print("false");
+         System.out.print("The reversed string is :"+check);
       }
     }
 }
