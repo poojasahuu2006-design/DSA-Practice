@@ -12,8 +12,8 @@ public class string_palindrome {
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
         string_palindrome obj=new  string_palindrome();
+         System.out.println("Give your String:" );
         String str = sc.nextLine();
-        System.out.println("Give your String:" );
         String check =(obj.string_char(str.length() - 1, str));
     if(check.equals(str)){
         System.out.println("true");
