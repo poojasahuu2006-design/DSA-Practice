@@ -3,12 +3,10 @@ public class prime {
     public void primeno(int i,int num,int count){
         //base condition
         if(num<=1){
+            System.out.println("false");
             return;
         }
-         if(num%i==0){
-         count=count+1;
-      }
-      if(i>=num){
+        if(i>num/i){
         if(count==0){
          System.out.println("true");
         }
@@ -16,6 +14,10 @@ public class prime {
          System.out.println("false");
         }
         return;
+      }
+
+       if(num%i==0){
+         count=count+1;
       }
       
       primeno(i+1,num,count);
@@ -27,6 +29,5 @@ public class prime {
         int num=sc.nextInt();
         prime obj=new prime();
         obj.primeno(2,num,0);
-        
-    }
+        }
 }
