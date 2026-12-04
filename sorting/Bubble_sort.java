@@ -2,7 +2,7 @@ import java.util.*;
 public class Bubble_sort {
    public static void Sort(int n, int [] arr){
        for(int i=0;i<n-1;i++){
-         for (int j=i;j<=i;j++){
+         for (int j=0;j<n-i-1;j++){
             if(arr[j]>arr[j+1]){
               int temp=arr[j];
               arr[j]=arr[j+1];
@@ -22,8 +22,8 @@ public class Bubble_sort {
         for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-     Bubble_sort obj=new Bubble_sort();
-     obj.Sort(n, arr);
+       Bubble_sort obj=new Bubble_sort();
+       obj.Sort(n, arr);
         System.out.println("Array elements are:");
 
         for (int i = 0; i < n; i++) {
