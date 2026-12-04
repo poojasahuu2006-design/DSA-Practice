@@ -22,7 +22,8 @@ public class Bubble_sort {
         for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-
+     Bubble_sort obj=new Bubble_sort();
+     obj.Sort(n, arr);
         System.out.println("Array elements are:");
 
         for (int i = 0; i < n; i++) {
