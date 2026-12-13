@@ -2,11 +2,10 @@ import java.util.Scanner;
 public class selection_sort {
     public static void Select(n,arr){
       for(int i=0;i<n;i++){
+        int arr[minIndex]=i;
         for(int j=0;j<n-1;j++){
-            if(arr[j]>arr[j+1]){
-                int temp=arr[j];
-                arr[j]=arr[j+1];
-                arr[j+1]=temp;
+           if(arr[j]<arr[minIndex]){
+            arr[minIndex]=j;
                 
             }
         }
