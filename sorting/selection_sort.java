@@ -7,7 +7,6 @@ public class selection_sort {
            if(arr[j]<arr[minIndex]){
             minIndex=j;
         }
-           
         }
          int temp=arr[i];
             arr[i]=arr[minIndex];
