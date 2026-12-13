@@ -1,7 +1,7 @@
 import java.util.Scanner;
 public class selection_sort {
     public static void Select(int n,int []arr){
-      for(int i=0;i<n;i++){
+      for(int i=0;i<n-1;i++){
         int minIndex=i;
         for(int j=i+1;j<n;j++){
            if(arr[j]<arr[minIndex]){
