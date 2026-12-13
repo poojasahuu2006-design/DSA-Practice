@@ -6,11 +6,12 @@ public class selection_sort {
         for(int j=0;j<n-1;j++){
            if(arr[j]<arr[minIndex]){
             arr[minIndex]=j;
-                
-            }
         }
-
-      }
+            int temp=arr[i];
+            arr[i]=arr[minIndex];
+            arr[minIndex]=temp;
+        }
+}
     }
 
       public static void main(String[] args) {
