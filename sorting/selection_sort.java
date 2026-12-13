@@ -2,15 +2,16 @@ import java.util.Scanner;
 public class selection_sort {
     public static void Select(n,arr){
       for(int i=0;i<n;i++){
-        int arr[minIndex]=i;
-        for(int j=0;j<n-1;j++){
+        int minIndex=i;
+        for(int j=i+1;j<n;j++){
            if(arr[j]<arr[minIndex]){
-            arr[minIndex]=j;
+            minIndex=j;
         }
-            int temp=arr[i];
+           
+        }
+         int temp=arr[i];
             arr[i]=arr[minIndex];
             arr[minIndex]=temp;
-        }
 }
     }
 
