@@ -1,5 +1,4 @@
 import java.util.Scanner;
-
 public class  insertion_sort{
     public static void Sort(int n,int [] arr){
    for(int i=1;i<n;i++){
@@ -12,7 +11,7 @@ public class  insertion_sort{
    arr[j + 1] = key;
    }
 
-    }
+}
 public static void main(String[] args){
      Scanner sc=new Scanner(System.in);
          System.out.println("Enter the size of array:");
