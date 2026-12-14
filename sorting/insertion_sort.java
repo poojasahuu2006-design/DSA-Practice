@@ -1,7 +1,8 @@
 import java.util.Scanner;
 
 public class  insertion_sort{
-    public void Sort(int n;int [] arr){
+    public void Sort(int n,int [] arr){
+
 
     }
 public static void main(String[] args) {
