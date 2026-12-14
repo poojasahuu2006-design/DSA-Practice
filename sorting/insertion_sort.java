@@ -9,6 +9,7 @@ public class  insertion_sort{
         arr[j+1]=arr[j];
         j--;
     }
+    key=j+1;
    }
 
     }
