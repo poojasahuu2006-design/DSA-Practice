@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class  insertion_sort{
-    public void Sort(int n,int [] arr){
+    public static void Sort(int n,int [] arr){
    for(int i=1;i<arr.length;i++){
     int key=arr[i];
     int j=i-1;
@@ -13,7 +13,7 @@ public class  insertion_sort{
    }
 
     }
-public  void main(String[] args) {
+public static void main(String[] args){
      Scanner sc=new Scanner(System.in);
          System.out.println("Enter the size of array:");
         int n = sc.nextInt();
