@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class  insertion_sort{
     public void Sort(int n,int [] arr){
-
+   for(int i)
 
     }
 public static void main(String[] args) {
