@@ -1,6 +1,9 @@
 import java.util.Scanner;
 
 public class  insertion_sort{
+    public void Sort(int ){
+
+    }
 public static void main(String[] args) {
      Scanner sc=new Scanner(System.in);
          System.out.println("Enter the size of array:");
@@ -10,7 +13,7 @@ public static void main(String[] args) {
           for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-       Select(n, arr);
+       Sort(n, arr);
         System.out.println("Array elements are:");
        for (int i = 0; i < n; i++) {
             System.out.print(arr[i] + " ");
