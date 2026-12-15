@@ -1,3 +1,4 @@
+import java.util.*;
 public class merge_sort {
 
     public static void MergeSort(int[] arr, int low, int high) {
