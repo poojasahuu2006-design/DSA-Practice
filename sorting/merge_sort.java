@@ -68,13 +68,10 @@ public class merge_sort {
         int n = sc.nextInt();
         int[] arr = new int[n];
         System.out.println("Enter array elements:");
-
         for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-
         MergeSort(arr, 0, n - 1);
-
         System.out.println("Sorted array:");
 
         for (int i = 0; i < n; i++) {
