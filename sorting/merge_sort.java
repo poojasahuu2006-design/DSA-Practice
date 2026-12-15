@@ -6,6 +6,7 @@ public class merge_sort {
            int mid = low+(high-low)/2;
 
             // Divide left part
+            merge_sort()
 
             // Divide right part
 
