@@ -1,13 +1,10 @@
-
 import java.util.Scanner;
-
 public class merge_sort {
 
     // 1. Divide the array
     public static void MergeSort(int[] arr, int low, int high) {
 
         if (low < high) {
-
             int mid = low + (high - low) / 2;
 
             // Divide left part
