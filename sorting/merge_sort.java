@@ -18,6 +18,9 @@ public class merge_sort {
         }
     }
 
+     // 2. Merge two sorted parts
+    public static void Merge(int[] arr, int low, int mid, int high) {
+
     public static void main(String[] args) {
 
          Scanner sc=new Scanner(System.in);
