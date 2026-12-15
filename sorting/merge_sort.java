@@ -9,6 +9,9 @@ public class merge_sort {
              // Divide left part
             MergeSort(arr, low, mid);
 
+              // Divide right part
+            MergeSort(arr, mid + 1, high);
+
         }
     }
 
