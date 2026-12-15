@@ -6,14 +6,11 @@ public class merge_sort {
 
         if (low < high) {
             int mid = low + (high - low) / 2;
-
             // Divide left part
             MergeSort(arr, low, mid);
-
             // Divide right part
             MergeSort(arr, mid + 1, high);
-
-            // Merge both sorted parts
+           // Merge both sorted parts
             Merge(arr, low, mid, high);
         }
     }
