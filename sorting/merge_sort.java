@@ -1,10 +1,8 @@
 import java.util.Scanner;
 public class merge_sort {
-
     // 1. Divide the array
     public static void MergeSort(int[] arr, int low, int high) {
-
-        if (low < high) {
+           if (low < high) {
             int mid = low + (high - low) / 2;
             // Divide left part
             MergeSort(arr, low, mid);
@@ -65,9 +63,7 @@ public class merge_sort {
     }
 
     public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
-
         System.out.println("Enter the size of array:");
         int n = sc.nextInt();
 
