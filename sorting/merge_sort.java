@@ -3,8 +3,7 @@ public class merge_sort {
     public static void MergeSort(int[] arr, int low, int high) {
 
         if (low<high) {
-
-            int mid = (low+high)/2;
+           int mid = (low+high)/2;
 
             // Divide left part
 
