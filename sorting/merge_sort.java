@@ -12,6 +12,9 @@ public class merge_sort {
               // Divide right part
             MergeSort(arr, mid + 1, high);
 
+            // Merge both sorted parts
+            Merge(arr, low, mid, high);
+
         }
     }
 
