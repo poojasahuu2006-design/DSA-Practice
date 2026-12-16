@@ -2,9 +2,7 @@ import java.util.Scanner;
 
 public class quick_sort {
     public static void Quick(int[] arr, int low, int high) {
-        for(int i=0;i<n;i++){
-          int pivot = arr [i]
-        }
+        
     }
       public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
