@@ -1,23 +1,18 @@
 import java.util.Scanner;
 
 public class quick_sort {
-
-    // Step 1: Quick Sort method
+// Quick Sort method
     public static void Quick(int[] arr, int low, int high) {
-
         if (low < high) {
-
-            int pi = Partition(arr, low, high);
-
+          int pi = Partition(arr, low, high);
             // Sort left subarray
             Quick(arr, low, pi - 1);
-
-            // Sort right subarray
+           // Sort right subarray
             Quick(arr, pi + 1, high);
         }
     }
 
-    // Step 2: Partition method
+    //  Partition method
     public static int Partition(int[] arr, int low, int high) {
 
         int pivot = arr[high];
@@ -42,9 +37,8 @@ public class quick_sort {
         return i + 1;
     }
 
-    // Step 3: Main method
+    //  Main method
     public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter the size of array:");
