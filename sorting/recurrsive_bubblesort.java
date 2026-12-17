@@ -19,7 +19,7 @@ public static void Sort(int[] arr, int n) {
     }
 
     // 3. Recursive call
-    ______________________;
+    Sort(arr,n);
 }
 public static void main(String[] args) {
          Scanner sc=new Scanner(System.in);
