@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+public class recurrsive_bubblesort{
 public static void Sort(int[] arr, int n) {
 
     // 1. Base condition
@@ -36,5 +36,6 @@ public static void main(String[] args) {
             System.out.print(arr[i] + " ");
         }
      }
+    }
     
       
