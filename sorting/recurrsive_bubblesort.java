@@ -16,13 +16,9 @@ public class recurrsive_bubblesort {
                 swapped = true;
             }
         }
-
-        // If no swapping, array is already sorted
         if (swapped == false) {
             return;
         }
-
-        // Recursive call
         Sort(arr, n - 1);
     }
 
