@@ -1,5 +1,6 @@
 import java.util.Scanner;
-public static void bubbleSort(int[] arr, int n) {
+
+public static void Sort(int[] arr, int n) {
 
     // 1. Base condition
     if (__________) {
@@ -29,11 +30,11 @@ public static void main(String[] args) {
        for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-       Select(n, arr);
+       Sort(n, arr);
         System.out.println("Array elements are:");
        for (int i = 0; i < n; i++) {
             System.out.print(arr[i] + " ");
         }
      }
     
-      }
+      
