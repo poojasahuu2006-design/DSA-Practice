@@ -3,10 +3,9 @@ public class recurrsive_bubblesort{
 public static void Sort(int[] arr, int n) {
 
     // 1. Base condition
-    if (arr.length()==1) {
-        return;
-    }
-
+    if (n <= 1) {
+    return;
+}
     
     for (int i = 0; i < n - 1; i++) {
 
