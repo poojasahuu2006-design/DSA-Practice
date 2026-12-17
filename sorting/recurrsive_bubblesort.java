@@ -1,8 +1,5 @@
-
 import java.util.Scanner;
-
 public class recurrsive_bubblesort {
-
     public static void Sort(int[] arr, int n) {
 
         // Base condition
@@ -10,10 +7,10 @@ public class recurrsive_bubblesort {
             return;
         }
 
-        // Track whether swapping happens
+        
         boolean swapped = false;
 
-        // One pass of Bubble Sort
+       
         for (int i = 0; i < n - 1; i++) {
 
             if (arr[i] > arr[i + 1]) {
