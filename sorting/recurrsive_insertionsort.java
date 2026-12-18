@@ -1,12 +1,6 @@
 import java.util.Scanner;
 public class recurrsive_insertionsort {
-    
-
-
-
-
-    
-       // Base condition
+    // Base condition
         if (n <= 1) {
             return;
         }
