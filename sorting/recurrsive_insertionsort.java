@@ -1,19 +1,16 @@
 import java.util.Scanner;
 public class recurrsive_insertionsort {
     public static void Sort(int n, int[] arr) {
-
-        // Base condition
+    // Base condition
         if (n <= 1) {
             return;
         }
-
-        // Sort first n-1 elements
+    // Sort first n-1 elements
         Sort(n - 1, arr);
 
-        // Insert last element at its correct position
+    // Insert last element at its correct position
         int key = arr[n - 1];
         int j = n - 2;
-
         while (j >= 0 && arr[j] > key) {
             arr[j + 1] = arr[j];
             j--;
