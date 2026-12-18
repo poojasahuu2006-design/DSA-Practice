@@ -1,11 +1,11 @@
 import java.util.Scanner;
 public class recurrsive_insertionsort {
     
-}
 
 
-public class recurrsive_bubblesort {
-    public static void Sort(int[] arr, int n) {
+
+
+    
        // Base condition
         if (n <= 1) {
             return;
