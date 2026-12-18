@@ -1,8 +1,5 @@
-
 import java.util.Scanner;
-
 public class recurrsive_insertionsort {
-
     public static void Sort(int n, int[] arr) {
 
         // Base condition
