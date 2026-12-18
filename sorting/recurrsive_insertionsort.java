@@ -1,7 +1,7 @@
 import java.util.Scanner;
 public class recurrsive_insertionsort {
     // Base condition
-        if (n <= 1) {
+        if(n <= 1) {
             return;
         }
     public static void Sort(int n,int [] arr){
