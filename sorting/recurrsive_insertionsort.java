@@ -4,22 +4,16 @@ public class recurrsive_insertionsort {
         if (n <= 1) {
             return;
         }
-    boolean swapped = false;
-       for (int i = 0; i < n - 1; i++) {
-            if (arr[i] > arr[i + 1]) {
-
-                int temp = arr[i];
-                arr[i] = arr[i + 1];
-                arr[i + 1] = temp;
-
-                swapped = true;
-            }
-        }
-        if (swapped == false) {
-            return;
-        }
-        Sort(arr, n - 1);
+    public static void Sort(int n,int [] arr){
+   for(int i=1;i<n;i++){
+    int key=arr[i];
+    int j=i-1;
+    while(j>=0 && arr[j]>key){
+        arr[j+1]=arr[j];
+        j--;
     }
+   arr[j + 1] = key;
+   }
 }
 
     public static void main(String[] args) {
