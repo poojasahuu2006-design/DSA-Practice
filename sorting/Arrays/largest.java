@@ -12,9 +12,11 @@ public class largest{
         int large=arr[0];
         for(int i=0;i<arr.length;i++){
             if(large<arr[i]){
-                System.out.println("The largest element is:"+arr[i]);
+                large=arr[i];
+               
             }
         }
+         System.out.println("The largest element is:"+large);
       
     }
 }
