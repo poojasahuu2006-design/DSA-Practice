@@ -11,9 +11,6 @@ public class largest{
             arr[i] = sc.nextInt();
         }
       
-        System.out.println("Array elements are:");
-       for (int i = 0; i < n; i++) {
-            System.out.print(arr[i] + " ");
-        }
+      
     }
 }
