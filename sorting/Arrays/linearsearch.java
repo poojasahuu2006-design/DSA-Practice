@@ -3,6 +3,7 @@ public class linearsearch {
     public static void main(String[] args) {
        int arr[] = {8, 1, 4, 9, 10};
        Scanner sc = new Scanner(System.in);
+       System.out.println("Give your target:");
        int target = sc.nextInt();
         boolean found = false;
         //loop for search
