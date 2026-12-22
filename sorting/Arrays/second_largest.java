@@ -11,8 +11,10 @@ public class second_largest {
        for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-        int large=arr[0];
         int second_largest=Integer.MIN_VALUE;
+        if(n>=2){
+          int large=arr[0];
+        
         for(int i=1;i<n ;i++){
            if(arr[i]>large){
             second_largest=large;
@@ -24,6 +26,9 @@ public class second_largest {
             }
             
         }
+
+        }
+        
          System.out.println("The second_largest element is:" +second_largest);
       
 }
