@@ -15,6 +15,7 @@ public class odd_element {
             count++;
          }
         }
+        
         System.out.println("The count of odd elements is :" +count);
     }
 }
