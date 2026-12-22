@@ -12,9 +12,11 @@ public class second_largest {
             arr[i] = sc.nextInt();
         }
         int large=arr[0];
-        int second_largest;
+        int second_largest=Integer.MIN_VALUE;
         for(int i=1;i<n ;i++){
-           
+           if(arr[i]>large){
+            second_largest=large;
+            large=arr[i];
                
             }
             
