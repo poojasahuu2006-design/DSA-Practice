@@ -19,6 +19,9 @@ public class second_largest {
             large=arr[i];
                
             }
+            else if(arr[i]>second_largest && arr[i]<large){
+                second_largest=arr[i];
+            }
             
         }
          System.out.println("The second_largest element is:" +second_largest);
