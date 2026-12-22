@@ -10,9 +10,11 @@ public class odd_element {
        for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-        int sum=0;
+        int count=0;
         for(int i=0;i<n;i++){
-         sum=sum+arr[i];
+         if(arr[i]%2!=0){
+
+         }
         }
         System.out.println("The sum of array elements is :" +sum);
     }
