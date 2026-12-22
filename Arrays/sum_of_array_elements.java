@@ -10,5 +10,10 @@ public class sum_of_array_elements {
        for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
+        int sum=0;
+        for(int i=0;i<n;i++){
+         sum=sum+arr[i];
+        }
+        System.out.println("");
     }
 }
