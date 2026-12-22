@@ -14,11 +14,7 @@ public class second_largest {
         int large=arr[0];
         int second_largest;
         for(int i=1;i<n ;i++){
-            if(large<arr[i]){
-                large=arr[i];
-                if(arr[i+1]>arr[i] && arr[i]<large){
-                 second_largest=arr[i];
-                }
+           
                
             }
             
