@@ -1,5 +1,4 @@
 import java.util.Scanner;
-
 public class odd_element {
     public static void main(String[] args) {
            Scanner sc=new Scanner(System.in);
@@ -13,9 +12,9 @@ public class odd_element {
         int count=0;
         for(int i=0;i<n;i++){
          if(arr[i]%2!=0){
-
+            count++;
          }
         }
-        System.out.println("The sum of array elements is :" +sum);
+        System.out.println("The count of odd elements is :" +count);
     }
 }
