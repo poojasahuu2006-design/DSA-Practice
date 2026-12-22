@@ -17,6 +17,7 @@ public class second_largest {
                 large=arr[i];
                
             }
+            if()
         }
          System.out.println("The largest element is:"+large);
       
