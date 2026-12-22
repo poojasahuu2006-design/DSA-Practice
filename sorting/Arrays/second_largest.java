@@ -36,7 +36,5 @@ public class second_largest {
         else {
             System.out.println("No distinct second largest element exists.");
         }
-
-       
     }
 }
