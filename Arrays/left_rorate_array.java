@@ -15,5 +15,8 @@ public class left_rorate_array {
         int temp[]=arr[i];
     }
     arr[n-1]=left;
-    System.out.print(temp[]);
+    for(int i = 0; i < n; i++) {
+    System.out.print(arr[i] + " ");
+    }
+}
 }
