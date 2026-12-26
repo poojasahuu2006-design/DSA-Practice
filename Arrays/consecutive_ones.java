@@ -19,8 +19,10 @@ public class consecutive_ones {
             else{
                 count=0;
             }
+            maxcount = Math.max(count, maxcount);
 
         }
+        System.out.println("The maximum count of con")
     }
     
 }
