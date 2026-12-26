@@ -11,7 +11,7 @@ public class reverse_array {
             arr[i] = sc.nextInt();
         }
         for(int i=arr.length;i<=0;i--){
-            
+            System.out.println(arr[i]);
         }
     }
 }
