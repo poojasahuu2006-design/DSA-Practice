@@ -19,7 +19,7 @@ public class left_rotate_array {
         }
          arr[n-1]=left;
         }
-     System.out.println("The left ro");
+     System.out.println("The left rotated array is :");
         for(int i = 0; i < n; i++) {
            System.out.print(arr[i] + " ");
         }
