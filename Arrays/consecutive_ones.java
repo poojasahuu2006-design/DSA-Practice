@@ -10,6 +10,11 @@ public class consecutive_ones {
         for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
+        int count=0;
+        int maxcount=0;
+        for (int i=0;i<n;i++){
+
+        }
     }
     
 }
