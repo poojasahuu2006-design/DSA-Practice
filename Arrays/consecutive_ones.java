@@ -22,7 +22,7 @@ public class consecutive_ones {
             maxcount = Math.max(count, maxcount);
 
         }
-        System.out.println("The maximum count of con")
+        System.out.println("The maximum count of consecutive ones is:" +maxcount);
     }
     
 }
