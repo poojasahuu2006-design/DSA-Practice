@@ -16,6 +16,9 @@ public class sorted_array {
             
         }
         System.out.println("array is sorted");
+        else{
+            System.out.println("array is not sorted");
+        }
 
     }
 }
