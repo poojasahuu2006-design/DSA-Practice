@@ -10,7 +10,7 @@ public class reverse_array {
         for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-        for(int i=arr.length;i<=0;i--){
+        for(int i=arr.length-1;i<=0;i--){
             System.out.println(arr[i]);
         }
     }
