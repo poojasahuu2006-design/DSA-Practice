@@ -11,8 +11,9 @@ public class left_rotate_array {
     for (int i = 0; i < n; i++) {
     arr[i] = sc.nextInt();
     }
-        if(n<=0){
-            System.out.print("Array must have 2 elements to perform left rotate operation ");
+        if(n <= 0) {
+        System.out.println("Invalid array size");
+        return;
         }
         if(n>0){
             int left=arr[0];
