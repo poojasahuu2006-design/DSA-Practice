@@ -11,6 +11,8 @@ public class left_rorate_array {
             arr[i] = sc.nextInt();
         }
     int left=arr[0];
-    for
+    for{int i=1;i<n;i++}{
+        int temp[]=arr[i];
+    }
     
 }
