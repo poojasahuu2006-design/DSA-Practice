@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class left_rorate_array {
+public class left_rotate_array {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
        System.out.println("Enter the size of array:");
@@ -19,7 +19,7 @@ public class left_rorate_array {
         }
          arr[n-1]=left;
         }
-    
+     System.out.println("The left ro");
         for(int i = 0; i < n; i++) {
            System.out.print(arr[i] + " ");
         }
