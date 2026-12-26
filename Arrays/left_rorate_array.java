@@ -12,7 +12,7 @@ public class left_rorate_array {
         }
     int left=arr[0];
     
-    for (int i = 0; i < n; i++) {
+    for (int i = 1; i < n; i++) {
     arr[i-1] = arr[i];
 }
    
