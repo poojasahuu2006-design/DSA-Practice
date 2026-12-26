@@ -10,5 +10,8 @@ public class reverse_array {
         for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
+        for(int i=arr.length;i<=0;i--){
+            
+        }
     }
 }
