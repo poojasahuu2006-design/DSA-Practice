@@ -24,7 +24,7 @@ public class remove_duplicates {
             }
         }
          System.out.println("After removing all the duplicates");
-          for(int i = 0; i <=j; i++) {
+          for(int i = 0; i<=j; i++) {
             System.out.print(arr[i] + " ");
         }
     }
