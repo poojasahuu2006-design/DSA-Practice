@@ -15,6 +15,10 @@ public class move_zero_to_the_end {
         for(int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
+        for(int i=0;i<n;i++){
+            if(arr)
+        }
+        
     }
     
 }
