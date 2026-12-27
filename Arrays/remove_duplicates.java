@@ -19,8 +19,13 @@ public class remove_duplicates {
         int j=0;
         for(int i=0;i<n;i++){
             if(arr[i]!=arr[j]){
-            
+            j++;
+            arr[j]=arr[i];
             }
+        }
+         System.out.println("After removing all the duplicates");
+          for(int i = 0; i < n; i++) {
+            System.out.print(arr[i] + " ");
         }
     }
 
