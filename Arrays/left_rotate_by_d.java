@@ -13,7 +13,7 @@ public class left_rotate_by_d {
         System.out.println("Enter array elements:");
         // Take array input
         int k=sc.nextInt();
-        int left=n%k;
+        k=k%n;
         for(int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
