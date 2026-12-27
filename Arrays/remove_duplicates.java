@@ -17,7 +17,7 @@ public class remove_duplicates {
             arr[i] = sc.nextInt();
         }
         int j=0;
-        for(int i=0;i<n;i++){
+        for(int i=1;i<n;i++){
             if(arr[i]!=arr[j]){
             j++;
             arr[j]=arr[i];
