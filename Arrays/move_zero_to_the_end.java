@@ -23,6 +23,10 @@ public class move_zero_to_the_end {
                  j++;
             }
         }
+        while(j < n) {
+           arr[j] = 0;
+           j++;
+}
         System.out.println("After moving all the zero at the end");
           for(int i = 0; i < n; i++) {
             System.out.print(arr[i] + " ");
