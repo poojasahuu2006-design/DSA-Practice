@@ -15,7 +15,7 @@ public class move_zero_to_the_end {
         for(int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-        System
+        System.out.println("After moving all the zero at the end");
         for(int i=0;i<n;i++){
             if(arr[i]==0){
                 arr[i]=arr[i-1];
