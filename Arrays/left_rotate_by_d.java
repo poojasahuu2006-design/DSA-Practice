@@ -14,14 +14,13 @@ public class left_rotate_by_d {
         // Take array input
         int k=sc.nextInt();
         k=k%n;
-        for(int i = 0; i < n; i++) {
-            arr[i] = sc.nextInt();
-        }
-       
+        for(int j=0;j<k;j++){
+            int first=arr[0];
         for(int i = 1; i < n; i++) {
             arr[i-1] = arr[i];
         }
-        arr[n-1] = left;
+        arr[n-1] = first;
+    }
         System.out.println("The left rotated array is:");
         for(int i = 0; i < n; i++) {
             System.out.print(arr[i] + " ");
