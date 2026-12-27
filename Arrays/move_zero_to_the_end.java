@@ -11,16 +11,21 @@ public class move_zero_to_the_end {
         }
         int arr[] = new int[n];
         System.out.println("Enter array elements:");
-        // Take array input
+        // Take array 
+        
         for(int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-        System.out.println("After moving all the zero at the end");
+        
         for(int i=0;i<n;i++){
             if(arr[i]==0){
                 arr[i]=arr[i-1];
             }
             
+        }
+        System.out.println("After moving all the zero at the end");
+          for(int i = 0; i < n; i++) {
+            System.out.print(arr[i] + " ");
         }
         
     }
