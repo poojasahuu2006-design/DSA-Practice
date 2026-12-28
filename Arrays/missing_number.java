@@ -7,7 +7,6 @@ public class missing_number{
         int n = sc.nextInt();
         if(n <= 0) {
             
-            
             System.out.println("Invalid array size");
             return;
         }
