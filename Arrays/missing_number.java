@@ -6,8 +6,6 @@ public class missing_number{
         System.out.println("Enter the size of array:");
         int n = sc.nextInt();
         if(n <= 0) {
-            
-            
             System.out.println("Invalid array size");
             return;
         }
