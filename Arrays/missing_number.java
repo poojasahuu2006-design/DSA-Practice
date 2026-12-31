@@ -16,7 +16,7 @@ public class missing_number{
             arr[i] = sc.nextInt();
         
         
-        }
+}
      }
 }
    
