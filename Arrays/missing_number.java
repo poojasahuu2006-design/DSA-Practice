@@ -13,7 +13,7 @@ public class missing_number{
         System.out.println("Enter array elements:");
         // Take array 
         
-        for(int i = 0; i < n; i++) {
+    for(int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
      }
