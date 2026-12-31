@@ -14,6 +14,7 @@ public class missing_number{
         // Take array 
         for(int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
+        
         }
      }
 }
