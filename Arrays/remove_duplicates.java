@@ -8,7 +8,7 @@ public class remove_duplicates {
         if(n <= 0) {
             System.out.println("Invalid array size");
             return;
-        }
+    }
         int arr[] = new int[n];
         System.out.println("Enter array elements:");
         // Take array 
