@@ -4,7 +4,7 @@ public class remove_duplicates {
       Scanner sc = new Scanner(System.in);
       System.out.println("Enter the size of   array:");
       int n = sc.nextInt();
-        if(n <= 0) {
+      if(n <= 0) {
             System.out.println("Invalid array size");
             return;
         }
